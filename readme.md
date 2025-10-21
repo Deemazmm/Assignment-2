@@ -5,9 +5,15 @@
 ## Project Description : 
 This is an updated version of my personal portfolio website, which includes interactivity and modern user-experience features.
 The site now includes:
+
 🕒  Greeting → A message that changes automatically based on the time of day.
+
 📂 Interactive Project Cards → Clicking a project title expands and closes its details.
+
+
 ✉️ Contact Form with Validation → Users receive feedback if any input field is empty and a success message when the form is correctly submitted.
+
+
 ✨ Smooth Scrolling & Hover Effects → Provides a better user experience when navigating and exploring projects.
 
 
